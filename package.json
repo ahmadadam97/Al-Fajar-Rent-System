@@ -1,1 +1,1 @@
-{ "name": "al-fajar-rent-system", "version": "1.0.0", "private": true, "scripts": { "start": "node server.js" } }
+{"name":"al-fajar-rent-system","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"@vercel/analytics":"^2.0.1"}}
