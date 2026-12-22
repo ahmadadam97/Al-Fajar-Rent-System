@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Fajar rent management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/views-a.css">
+<link rel="stylesheet" href="css/views-b.css">
+<link rel="stylesheet" href="css/views-c.css">
+</head>
+<body class="app">
+<aside class="side" id="side">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span id="brand-name"></span></a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="side-foot"><button class="link" id="reset">Reset demo data</button><small>Demo with sample tenants. No real money or messages move.</small></div>
+</aside>
+<div class="shade" id="shade"></div>
+<div class="main">
+  <header class="top">
+    <button class="icon-btn menu-btn" id="menu" aria-label="Open menu"></button>
+    <div class="search"><span id="search-icon"></span><input id="q" type="search" placeholder="Find a unit or tenant" aria-label="Find a unit or tenant" autocomplete="off"><div id="q-results" class="search-results" hidden></div></div>
+    <div class="top-date" id="top-date"></div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<script src="js/core.js"></script>
+<script src="js/views/dashboard.js"></script>
+<script src="js/views/building.js"></script>
+<script src="js/views/reports.js"></script>
+<script src="js/views/tenants.js"></script>
+<script src="js/views/invoices.js"></script>
+<script src="js/views/payments.js"></script>
+<script src="js/views/reminders.js"></script>
+<script src="js/views/maintenance.js"></script>
+<script src="js/views/settings.js"></script>
+<script src="js/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+/* Tenants, invoices, payments */
+.view-tenants .nowrap,.view-invoices .nowrap,.view-payments .nowrap,.doc .nowrap{white-space:nowrap}
+.view-tenants .note{display:block;color:#7a4c00;font-weight:600}
+.view-tenants .notice{background:var(--partial-bg);color:#5c3900;border-radius:8px;padding:10px 14px;margin-bottom:16px}
+.view-tenants .notice .link{color:inherit;font-weight:600}
+.view-tenants .back{margin-bottom:10px}
+.view-tenants .page-head .badge{margin-left:8px}
+.view-tenants .grid{margin-bottom:20px}
+.view-tenants .dl dd{overflow-wrap:anywhere}
+.view-tenants .owed{color:var(--overdue)}
+.view-tenants .statement>header{margin-bottom:8px}
+.view-tenants .print-only{display:none}
+.view-payments .how{margin-bottom:20px}
+.view-payments .how p{color:var(--ink-2);margin-top:4px;max-width:70ch}
+/* printable invoice and receipt (inside modals) */
+.doc{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.doc-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.doc-head p{color:var(--ink-2);margin:2px 0 6px}
+.doc .sum td{font-weight:700;border-top:2px solid var(--line)}
+.doc .table td,.doc .table th{padding-inline:8px}
+.doc-balance{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;background:var(--green-3);border-radius:8px;padding:12px 16px}
+.doc-balance strong{font-size:24px}
+@media print{
+  .view-tenants .no-print{display:none!important}
+  .view-tenants .print-only{display:block}
+  .view-tenants .table td,.view-tenants .table th{padding:6px}
+  body:has(dialog.kr-print[open])>:not(dialog){display:none!important}
+  body:has(dialog.kr-print[open]) dialog:not(.kr-print){display:none!important}
+  dialog.modal.kr-print{position:absolute;inset:0 auto auto 0;margin:0;width:100%;max-width:100%;max-height:none;overflow:visible;box-shadow:none}
+  dialog.kr-print::backdrop{display:none}
+  dialog.kr-print .actions,dialog.kr-print [data-close]{display:none!important}
+}
